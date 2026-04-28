@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca - Préstamo de Libros</title>
+</head>
+
+<body>
+    <h1>Sistema básico de biblioteca</h1>
+
+    <h2>Registrar cliente</h2>
+    <form action="registrar_cliente.php" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="documento" placeholder="Documento" required>
+        <input type="text" name="telefono" placeholder="Teléfono">
+        <button type="submit">Guardar cliente</button>
+    </form>
+
+    <h2>Registrar libro</h2>
+    <form action="registrar_libro.php" method="POST">
+        <input type="text" name="titulo" placeholder="Título" required>
+        <input type="text" name="autor" placeholder="Autor" required>
+        <input type="text" name="categoria" placeholder="Categoría">
+        <button type="submit">Guardar libro</button>
+    </form>
+
+    <h2>Registrar préstamo</h2>
+    <form action="registrar_prestamo.php" method="POST">
+        <input type="number" name="id_cliente" placeholder="ID cliente" required>
+        <input type="number" name="id_libro" placeholder="ID libro" required>
+        <input type="date" name="fecha_prestamo" required>
+        <button type="submit">Registrar préstamo</button>
+    </form>
+
+    <h2>Consultar préstamos</h2>
+    <form action="consultar_prestamos.php" method="GET">
+        <button type="submit">Ver préstamos</button>
+    </form>
+
+    <h2>Registrar devolución</h2>
+    <form action="devolver_libro.php" method="POST">
+        <input type="number" name="id_prestamo" placeholder="ID préstamo" required>
+        <input type="date" name="fecha_devolucion" required>
+        <button type="submit">Registrar devolución</button>
+    </form>
+</body>
+
+</html>
